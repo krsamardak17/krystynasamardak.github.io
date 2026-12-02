@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krystyna Samardak | Web Designer</title>
+</head>
+<body>
+  <header>
+    <h1>Krystyna Samardak</h1>
+    <p>Web Design · WordPress · Elementor · AI Tools</p>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p>I have a Bachelor's degree in Computer Engineering and I am learning web design. I build websites with WordPress and Elementor, and I enjoy creating videos with AI tools. I learn fast, work carefully and I am looking for an internship in web-design or  digital in Germany.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <h3>Website for a small business</h3>
+    <p>Built and redesigned a website for a small company with WordPress and Elementor, hosted on GoDaddy. I tested every change on a staging version first and then published it live with a modern design.</p>
+    <a href="https://fhupremiumab.com">View website</a>
+
+    <h3>AI videos for TikTok</h3>
+    <p>Short videos made with AI: images in Midjourney, animation in Kling and AI-generated music.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>WordPress, Elementor, staging to live</li>
+      <li>Midjourney, Kling, AI music</li>
+      <li>Excel, Microsoft Word</li>
+    </ul>
+  </section>
+
+  <section id="languages">
+    <h2>Languages</h2>
+    <p>English B2 · German B2 (telc certificate) · Ukrainian (native) · Russian C2</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:kr.samardak@gmail.com">kr.samardak@gmail.com</a></p>
+  </section>
+</body>
+</html>
